@@ -1,25 +1,32 @@
 ## LISTA COMANDI 
 
 **User**
-User è un comando che serve per visualizzare la lista degli utenti connessi. Per implementarlo...
 
-**<New>**
-New è il comando da utilizzare per creare un nuovo gruppo. La sua implementazione prevede che...
+E' un comando che serve per visualizzare la lista degli utenti connessi. Per implementarlo...
 
-**<Join>**
-Join serve per unirsi a un gruppo già esistente. E' stato implementato...
+**New**
+E' il comando da utilizzare per creare un nuovo gruppo. La sua implementazione prevede che...
 
-**<Groups>**
-Groups è il comando che va utilizzato nel caso si voglia avere la lista dei gruppi. La sua implementazione...
+**Join**
 
-**<Quit>** 
-Quit è il comando con cui si esce dal gruppo, ma non dal progetto. La sua implementazione...
+Serve per unirsi a un gruppo già esistente. E' stato implementato...
 
-**<Invite>**
-Con Invite, si invita uno specifico utente, ricercato in base al nome, in un gruppo. La sua implementazione...
+**Groups**
 
-**<Help>**
-Help serve per conoscere la lista completa dei comandi. E' stato implementato
+E' il comando che va utilizzato nel caso si voglia avere la lista dei gruppi. La sua implementazione...
 
-**<Exit>**
-Con Exit, a differenza che con Quit, si esce da tutto il programma.
+**Quit** 
+
+E' il comando con cui si esce dal gruppo, ma non dal progetto. La sua implementazione...
+
+**Invite**
+
+Con questo comando, si invita uno specifico utente, ricercato in base al nome, in un gruppo. La sua implementazione...
+
+**Help**
+
+Serve per conoscere la lista completa dei comandi. E' stato implementato
+
+**Exit**
+
+A differenza del comando Quit, serve a uscire da tutto il programma.

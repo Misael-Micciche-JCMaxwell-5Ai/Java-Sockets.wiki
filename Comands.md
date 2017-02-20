@@ -1,6 +1,6 @@
 ## LISTA COMANDI 
 
-**<User>**
+**User**
 User è un comando che serve per visualizzare la lista degli utenti connessi. Per implementarlo...
 
 **<New>**

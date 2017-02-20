@@ -5,6 +5,7 @@
 E' un comando che serve per visualizzare la lista degli utenti connessi. Per implementarlo...
 
 **New**
+
 E' il comando da utilizzare per creare un nuovo gruppo. La sua implementazione prevede che...
 
 **Join**

@@ -10,9 +10,7 @@
 
 **Quit** - E' il comando con cui si esce dal gruppo, ma non dal progetto. La sua implementazione prevede anche qui l'utilizzare una lista e poi inviare una notifica a tutti gli altri utenti del gruppo
 
-**Invite**
-
-Con questo comando, si invita uno specifico utente, ricercato in base al nome, in un gruppo. La sua implementazione...
+**Invite** - Con questo comando, si invita uno specifico utente, ricercato in base al nome, in un gruppo. La sua implementazione...
 
 **Help** - Serve per conoscere la lista completa dei comandi.
 

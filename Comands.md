@@ -2,7 +2,7 @@
 
 **User**
 
-E' un comando che serve per visualizzare la lista degli utenti connessi. Per implementarlo...
+E' un comando che serve per visualizzare la lista degli utenti connessi. Tramite la lista _listaClient_, dichiarata _static_ nella classe ServerTestoMultiThreaded, stampa tutti i nickname dei client connessi.
 
 **New**
 
